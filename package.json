@@ -1,0 +1,9 @@
+{
+  "name": "exp8-session-tracking",
+  "version": "1.0.0",
+  "description": "Node session tracking example",
+  "main": "server.js",
+  "dependencies": {
+    "cookie": "^0.5.0"
+  }
+}
